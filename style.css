@@ -230,10 +230,11 @@ body {
     }
 
     .back-panel {
-        width: 100%;
-        max-width: none;
-        padding: 28px 20px;
-    }
+    width: 100%;
+    max-width: none;
+    padding: 28px 18px;
+    margin: 0 auto;
+}
 
     .back-panel h2 {
         font-size: 48px;
@@ -241,10 +242,10 @@ body {
     }
 
     .back-panel p {
-        font-size: 14px;
-        line-height: 1.5;
-        margin: 15px 0;
-    }
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 14px 0;
+}
 
     .back-logo {
         width: 110px;
