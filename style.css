@@ -223,4 +223,37 @@ body {
     color: #D5B46C;
     letter-spacing: 0;
     margin-bottom: 30px;
+}@media screen and (max-width: 600px) {
+
+    .back {
+        padding: 20px 12px;
+    }
+
+    .back-panel {
+        width: 100%;
+        max-width: none;
+        padding: 28px 20px;
+    }
+
+    .back-panel h2 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .back-panel p {
+        font-size: 14px;
+        line-height: 1.5;
+        margin: 15px 0;
+    }
+
+    .back-logo {
+        width: 110px;
+        margin-top: 12px;
+    }
+
+    .back-button {
+        margin-top: 15px;
+        padding: 10px 20px;
+    }
+
 }
