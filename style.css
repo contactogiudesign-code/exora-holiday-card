@@ -20,7 +20,7 @@ body {
     justify-content: center;
     align-items: center;
 
-    background-image: url("images/PATRON_NAVIDENO.png");
+    background-image: url("PATRON_NAVIDENO.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -58,7 +58,7 @@ body {
     align-items: center;
     padding: 50px 20px;
 
-    background-image: url("images/PATRON_NAVIDENO.png");
+    background-image: url("PATRON_NAVIDENO.png");
     background-size: cover;
     background-position: center;
 }
