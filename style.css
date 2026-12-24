@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: #07172F;
+}
+
+.christmas-card {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.front {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url("images/PATRON_NAVIDENO.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.front-panel {
+    width: 64%;
+    max-width: 600px;
+    padding: 35px 20px;
+    background: #07172F;
+    text-align: center;
+}
+
+.front-panel h1 {
+    font-family: 'Cormorant Garamond', serif;
+    margin: 0;
+    color: #D5B46C;
+    font-size: clamp(42px, 5vw, 58px);
+    font-weight: 500;
+    line-height: 0.95;
+    letter-spacing: 1px;
+}
+
+.front-panel p {
+    font-family: 'Cormorant Garamond', serif;
+    color: #F5EEDC;
+    font-size: clamp(19px, 2.5vw, 25px);
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    margin: 20px 0 0;
+}.back {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+
+    background-image: url("images/PATRON_NAVIDENO.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.back-panel {
+    width: 64%;
+    max-width: 600px;
+    padding: 45px 35px;
+
+    background: #07172F;
+    color: #F5EEDC;
+    text-align: center;
+    border: 1px solid #C99A4B;
+}
+
+.back-panel h2 {
+    color: #C99A4B;
+    font-size: 38px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.back-panel {
+    width: 64%;
+    max-width: 600px;
+    padding: 55px 45px;
+
+    background: #07172F;
+    color: #F5EEDC;
+    text-align: center;
+    border: 1px solid #C99A4B;
+}
+
+.back-panel h2 {
+    color: #C99A4B;
+    font-size: 42px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+}
+
+.back-panel p {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 2;
+    margin: 25px 0;
+}
+
+.back-logo {
+    width: 150px;
+    height: auto;
+    margin-top: 35px;
+}
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 1.9;
+    margin: 22px 0;
+
+
+.back-logo {
+    width: 150px;
+    height: auto;
+    margin-top: 15px;
+}.open-button {
+    display: block;
+    margin: 30px auto 0;
+    padding: 14px 32px;
+    background: transparent;
+    color: #D5B46C;
+    border: 1px solid #D5B46C;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.open-button:hover {
+    background: #D5B46C;
+    color: #07172F;
+    transform: translateY(-2px);
+}
+
+.open-button:hover {
+    background: #F5EEDC;
+    transform: translateY(-3px);
+}.christmas-card {
+    width: 100%;
+    min-height: 100vh;
+    perspective: 1500px;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    transform-style: preserve-3d;
+    transition: transform 1.2s ease;
+}
+
+.card-inner.flipped {
+    transform: rotateY(180deg);
+}
+
+.front,
+.back {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    min-height: 100vh;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.front {
+    transform: rotateY(0deg);
+}
+
+.back {
+    transform: rotateY(180deg);
+}.back-button {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 28px;
+    background: transparent;
+    color: #C99A4B;
+    border: 1px solid #C99A4B;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: #C99A4B;
+    color: #07172F;
+}.back-panel {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.back-panel h2 {
+    font-family: 'Parisienne', cursive;
+    font-size: 58px;
+    font-weight: normal;
+    color: #D5B46C;
+    line-height: 1;
+    letter-spacing: 0;
+    margin: 0 0 35px;
+}
+
+.back-panel p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    line-height: 1.7;
+}.back-panel h2 {
+    font-family: 'Parisienne', cursive;
+    font-size: 62px;
+    font-weight: normal;
+    color: #D5B46C;
+    letter-spacing: 0;
+    margin-bottom: 30px;
+}
